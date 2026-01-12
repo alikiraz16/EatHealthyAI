@@ -79,15 +79,5 @@ jupyter notebook main.ipynb
 - **Input Size**: 224x224 piksel
 - **Transfer Learning**: Son katmanlar özelleştirilmiş
 - **Output**: 79 sınıf (softmax)
-
-## 🎓 Akademik Bilgi
-
+  
 Bu proje, **Yönetim Bilişim Sistemleri** bölümü **Yapay Zeka** dersi kapsamında geliştirilmiştir.
-
-## 📝 Lisans
-
-Bu proje eğitim amaçlı geliştirilmiştir.
-
----
-
-⭐ Projeyi beğendiyseniz yıldız vermeyi unutmayın!
